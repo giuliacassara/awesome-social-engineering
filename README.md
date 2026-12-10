@@ -124,6 +124,7 @@ Documentation
 * [The Social-Engineer portal](https://www.social-engineer.org/) - Everything you need to know as a social engineer is in this site. You will find podcasts, resources, framework, informations about next events, blog ecc...
 
 * [Layer 8 conference and podcast](https://layer8conference.com/) - Conference and podcast that is focused on OSINT and Social Engineering.
+* [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured datasets, and MCP support for teams and AI agents.
 
 Tools
 =================
