@@ -163,6 +163,7 @@ Miscellaneous
 * [Social Engineering: Compromising Users with an Office Document](http://resources.infosecinstitute.com/social-engineering-compromising-users-using-office-document/) - Infosec Institute
 * [The Persuasion Reading List](http://blog.dilbert.com/post/129784168866/the-persuasion-reading-list) - Scott Adams' Blog
 * [How I Socially Engineer Myself Into High Security Facilities](https://motherboard.vice.com/en_us/article/qv34zb/how-i-socially-engineer-myself-into-high-security-facilities) - Sophie Daniel
+* [Xcelcor: Plain-English Scam Alerts and Security Guides](https://xcelcor.com/guides) - Xcelcor (free, no sign-up; also scam reporting tools and an FTC-backed phone lookup)
 
 ### Movies
 * [Tiger Team (TV series)](https://en.wikipedia.org/wiki/Tiger_Team_)
